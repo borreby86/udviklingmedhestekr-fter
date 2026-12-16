@@ -365,6 +365,16 @@ export default function GarminBlazeHestePage(): React.JSX.Element {
               <img src="/garmin-blaze-aktivitetsoversigt.jpg" alt="Garmin Blaze aktivitetsoversigt efter en tur, med puls, distance og hudtemperatur" />
               <p className="gb-app-caption">Opsummeringen bagefter: varighed, distance, maks. og gennemsnitlig puls, hvilepuls og hudtemperatur.</p>
             </motion.div>
+            <motion.div
+              className="gb-app-item"
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+            >
+              <img src="/garmin-fenix8-ur.jpg" alt="Garmin fēnix 8 smartwatch, kompatibelt med Blaze appen" />
+              <p className="gb-app-caption">Har du i forvejen et kompatibelt Garmin-ur, som fēnix 8 her, kan du også se data direkte på håndleddet. Det er ikke nødvendigt: appen på telefonen viser det hele.</p>
+            </motion.div>
           </div>
           <p className="gb-app-disclaimer">Produktbilleder og skærmbilleder: Garmin</p>
         </div>
