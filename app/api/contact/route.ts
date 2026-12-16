@@ -71,6 +71,9 @@ export async function POST(request: Request) {
       case 'forespoergsel-kommuner-unge':
         subject = `Forespørgsel kommuner/unge - ${name}`
         break
+      case 'garmin-blaze-heste':
+        subject = `Garmin Blaze - rabatkode ønskes af ${name}`
+        break
     }
 
     let htmlContent = `

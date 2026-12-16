@@ -9299,6 +9299,226 @@ nav.scrolled .mobile-menu-btn {
   .bento-grid { grid-template-columns: 1fr; }
 }
 
+/* ============================================================
+   GARMIN BLAZE LANDINGSSIDE (/garmin-blaze-heste)
+   Genbruger maestro-* tokens/klasser for hero, intro og pillars.
+   Nye klasser herunder er præfikset gb- og er kun til denne side.
+   ============================================================ */
+.gb-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+.gb-badge {
+  font-family: var(--font-label);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+  border: 1px solid rgba(244, 245, 247, 0.4);
+  border-radius: 100px;
+  padding: 0.4rem 0.9rem;
+  white-space: nowrap;
+}
+
+.gb-product-images {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.gb-spec-list {
+  list-style: none;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-stone);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem 2rem;
+}
+.gb-spec-list li {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--color-soft-brown);
+}
+.gb-spec-list svg {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  color: var(--color-copper);
+  margin-top: 0.2rem;
+}
+.gb-spec-link {
+  display: inline-block;
+  margin-top: 1.75rem;
+  font-size: 0.9rem;
+  color: var(--color-copper);
+  text-decoration: underline;
+}
+
+/* --- App/ur-visning --- */
+.gb-app-section {
+  padding: 8rem 0;
+  background: var(--color-earth);
+}
+.gb-app-section .section-label { color: var(--color-gold); }
+.gb-app-section h2 { color: var(--color-cream); }
+.gb-app-section .maestro-section-intro { color: rgba(244, 245, 247, 0.75); }
+.gb-app-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: start;
+}
+.gb-app-item { text-align: center; }
+.gb-app-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+.gb-app-caption {
+  margin-top: 1.25rem;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: rgba(244, 245, 247, 0.65);
+}
+.gb-app-disclaimer {
+  text-align: center;
+  margin-top: 3.5rem;
+  font-size: 0.8rem;
+  color: rgba(244, 245, 247, 0.4);
+}
+
+/* --- Tilbud/pris + formular --- */
+.gb-offer-section {
+  padding: 8rem 0;
+  background: var(--color-cream-warm);
+}
+.gb-offer-section .section-label { color: var(--color-copper); }
+.gb-offer-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1fr;
+  gap: 4rem;
+  align-items: start;
+  margin-top: 3rem;
+}
+.gb-price-box {
+  background: var(--color-earth);
+  color: var(--color-cream);
+  padding: 2.5rem;
+  border-radius: 4px;
+}
+.gb-price-old {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  text-decoration: line-through;
+  color: rgba(244, 245, 247, 0.5);
+}
+.gb-price-new {
+  font-family: var(--font-display);
+  font-size: 2.75rem;
+  color: var(--color-gold);
+  line-height: 1;
+  margin: 0.4rem 0 0.75rem;
+}
+.gb-price-note {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: rgba(244, 245, 247, 0.6);
+}
+.gb-offer-list {
+  list-style: none;
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(244, 245, 247, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.gb-offer-list li {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  font-size: 0.9rem;
+  color: rgba(244, 245, 247, 0.8);
+}
+.gb-offer-list svg {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  margin-top: 0.15rem;
+  color: var(--color-gold);
+}
+.gb-offer-copy {
+  margin-top: 2rem;
+  font-size: 1rem;
+  line-height: 1.85;
+  color: var(--color-soft-brown);
+}
+.gb-form-card {
+  background: var(--color-cream);
+  border: 1px solid var(--color-stone);
+  border-radius: 4px;
+  padding: 2.5rem;
+  box-shadow: 0 20px 60px rgba(52, 64, 79, 0.1);
+}
+.gb-form-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--color-earth);
+  margin: 0 0 0.5rem;
+}
+.gb-form-card > p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--color-soft-brown);
+  margin: 0 0 1.75rem;
+}
+.gb-form-card .form-group label { color: var(--color-earth); }
+.gb-form-card .form-group input,
+.gb-form-card .form-group textarea {
+  background: var(--color-cream-warm);
+  border: 1px solid var(--color-stone);
+  color: var(--color-earth);
+}
+.gb-form-card .form-group input::placeholder,
+.gb-form-card .form-group textarea::placeholder { color: var(--color-sage); }
+.gb-form-card .form-group input:focus,
+.gb-form-card .form-group textarea:focus {
+  border-color: var(--color-copper);
+  background: var(--color-cream);
+}
+
+@media (max-width: 1100px) {
+  .gb-app-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 640px;
+  }
+  .gb-offer-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+@media (max-width: 768px) {
+  .gb-app-section { padding: 5rem 0; }
+  .gb-app-grid {
+    grid-template-columns: 1fr;
+    max-width: 320px;
+  }
+  .gb-offer-section { padding: 5rem 0; }
+  .gb-spec-list { grid-template-columns: 1fr; }
+  .gb-price-box,
+  .gb-form-card { padding: 1.75rem; }
+}
+
 /* ===== Floating contact ===== */
 .fc-cluster {
   position: fixed;
